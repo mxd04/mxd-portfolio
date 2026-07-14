@@ -18,7 +18,7 @@ const brands: Brand[] = [
   {
     name: "Tony Saik",
     url: "https://www.instagram.com/tonysaik",
-    wordmarkClass: "italic tracking-tight",
+    wordmarkClass: "tracking-tight",
     hoverTextClass: "hover:text-violet-400",
     hoverGlowClass:
       "hover:drop-shadow-[0_0_20px_rgba(167,139,250,0.55)]",
