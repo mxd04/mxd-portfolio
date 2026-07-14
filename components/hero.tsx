@@ -150,15 +150,15 @@ export function Hero() {
           }}
         />
         
-        <div className="relative w-64 h-64 md:w-[400px] md:h-[400px] rounded-full overflow-hidden border border-white/10 shadow-xl z-20">
-          <Image 
-            src={profile.photo || "/placeholder.svg"} 
-            alt={profile.name} 
-            fill 
-            priority
-            className="object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out" 
-          />
-        </div>
+<div className="relative w-64 h-64 md:w-[400px] md:h-[400px] rounded-full overflow-hidden border border-white/10 shadow-xl z-20">
+  <Image
+    src={profile.photo || "/placeholder.svg"}
+    alt={profile.name}
+    fill
+    priority
+    className="object-cover grayscale-0 md:grayscale md:hover:grayscale-0 transition-all duration-700 ease-in-out"
+  />
+</div>
 
         {badges.map((b, i) => (
           <Badge key={i} {...b} />
