@@ -78,7 +78,6 @@ export const works: Work[] = [
   { title: "Work 6", type: "image", src: "/works/4.png" },
   { title: "Work 5", type: "image", src: "/works/5.png" },
   { title: "Work 6", type: "image", src: "/works/6.png" },
-  { title: "Work 5", type: "image", src: "/works/7.png" },
   { title: "Work 6", type: "image", src: "/works/8.png" },
   { title: "Work 6", type: "image", src: "/works/9.png" },
   
