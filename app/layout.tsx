@@ -17,7 +17,6 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-<<<<<<< HEAD
         url: '/icon.png',
         media: '(prefers-color-scheme: light)',
       },
@@ -31,21 +30,6 @@ export const metadata: Metadata = {
       },
     ],
     apple: '/icon.png',
-=======
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
->>>>>>> dfd4c01da049bb04d8fcf03ae8f13523073805b0
   },
 }
 
